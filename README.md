@@ -1,8 +1,59 @@
-# Projeto-FullStack-App-Delivery-Oficial
+# 🍽️ Projeto Full-Stack Delivery App
 
-O projeto consistiu na criação de um site institucional para um restaurante italiano fictício, desenvolvido com foco na experiência do usuário e na apresentação visual dos pratos e serviços oferecidos.
-Foram utilizados HTML5 e CSS3 para a construção do front-end, priorizando uma estrutura semântica, responsividade e design atrativo inspirado em elementos da cultura italiana. O layout foi planejado para oferecer uma navegação intuitiva, com seções dedicadas ao cardápio, reservas, contato e informações sobre o restaurante.
+> Aplicação web completa de delivery desenvolvida como projeto prático para a disciplina de **Laboratório de Desenvolvimento de Software**.
 
-Embora o projeto tenha sido implementado principalmente com tecnologias de front-end, também foram incluídos conceitos básicos de back-end — como a simulação de formulários de contato e reservas — utilizando apenas recursos de HTML e CSS para estruturar a interface e representar o comportamento esperado do sistema.
+---
 
-O objetivo principal foi exercitar boas práticas de desenvolvimento web, organização de código e estilização moderna, reforçando conhecimentos sobre estruturação de páginas, hierarquia de conteúdo, uso de classes e seletores CSS, além de técnicas de design responsivo.
+## 📌 Sobre o Projeto
+
+O **Projeto Full-Stack Delivery App** é uma plataforma voltada para o gerenciamento e exibição de cardápios de restaurantes/delivery, permitindo a categorização de pratos, visualização detalhada de itens com fotos e ingredientes, além de autenticação e controle de usuários.
+
+O projeto foi construído utilizando **Python** com o framework **Django**, aproveitando seu ORM, painel administrativo integrado e arquitetura MVC/MVT robusta.
+
+---
+
+## ✨ Funcionalidades
+
+- 📋 **Gestão de Cardápio (Menu)**:
+  - Organização dos pratos por categorias (ex.: Almoço, Pizzas, Massas).
+  - Cadastro detalhado de pratos contendo título, descrição, preço, ingredientes, status de disponibilidade e foto de capa.
+- 👤 **Módulo de Usuários**:
+  - Cadastro, login e autenticação de usuários da plataforma.
+- 🛡️ **Painel Administrativo (Django Admin)**:
+  - Controle e curadoria completa do catálogo de itens, categorias e permissões do sistema.
+- 🖼️ **Gerenciamento de Imagens**:
+  - Upload e exibição de fotos para os produtos cadastrados.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Linguagem:** [Python 3](https://www.python.org/)
+- **Framework Web:** [Django](https://www.djangoproject.com/)
+- **Banco de Dados:** SQLite (nativo e configurado para desenvolvimento local)
+- **Manipulação de Imagens:** Pillow
+- **Front-end:** HTML5, CSS3 e Django Templates
+- **Versionamento:** Git & GitHub
+
+---
+
+## 📁 Estrutura do Projeto
+
+```text
+Projeto-FullStack-App-Delivery-Oficial/
+│
+├── delivery/               # Configurações globais do Django (settings, urls, wsgi)
+├── menu/                   # App responsável pelos pratos, categorias e exibição do cardápio
+│   ├── migrations/
+│   ├── models.py           # Modelos de Categoria e ItemMenu
+│   ├── views.py
+│   └── ...
+├── usuarios/               # App responsável pela autenticação e controle de usuários
+│   ├── migrations/
+│   ├── models.py           # Modelos de Usuario
+│   ├── views.py
+│   └── ...
+├── media/ / post_img/      # Uploads de imagens dos produtos
+├── db.sqlite3              # Banco de dados local SQLite
+├── manage.py               # Utilitário CLI do Django
+└── README.md               # Documentação do projeto

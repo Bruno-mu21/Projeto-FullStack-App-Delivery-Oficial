@@ -57,3 +57,61 @@ Projeto-FullStack-App-Delivery-Oficial/
 ├── db.sqlite3              # Banco de dados local SQLite
 ├── manage.py               # Utilitário CLI do Django
 └── README.md               # Documentação do projeto
+
+Como Executar o Projeto Localmente
+Pré-requisitos
+Python 3.10+ instalado no seu sistema.
+
+Git instalado.
+
+Passo a passo
+Clone o repositório:
+
+Bash
+
+
+git clone [https://github.com/SEU-USUARIO/Projeto-FullStack-App-Delivery-Oficial.git](https://github.com/SEU-USUARIO/Projeto-FullStack-App-Delivery-Oficial.git)
+cd Projeto-FullStack-App-Delivery-Oficial
+Crie e ative um ambiente virtual:
+
+Bash
+
+
+# Linux/macOS
+python3 -m venv venv
+source venv/bin/activate
+
+# Windows
+python -m venv venv
+venv\Scripts\activate
+Instale as dependências:
+
+Bash
+
+
+pip install django pillow
+# Caso possua um requirements.txt:
+# pip install -r requirements.txt
+Aplique as migrações do banco de dados:
+
+Bash
+
+
+python manage.py migrate
+Crie um superusuário para acessar o painel administrativo:
+
+Bash
+
+
+python manage.py createsuperuser
+Inicie o servidor de desenvolvimento:
+
+Bash
+
+
+python manage.py runserver
+Acesse no navegador:
+
+Interface Principal: http://127.0.0.1:8000/
+
+Painel de Administração: http://127.0.0.1:8000/admin/

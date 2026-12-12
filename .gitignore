@@ -9,4 +9,6 @@ __pycache__/
 !.env.example
 *.log
 .vscode/
-.idea/
+.idea/*.sqlite3
+Thumbs.db
+mintty.*.png
